@@ -1,64 +1,98 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aurora Films — Cinematic Storytelling</title>
-  <meta name="description" content="Aurora Films — A premium film production studio dedicated to cinematic storytelling that moves audiences." />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurora Films — Cinematic Storytelling</title>
+    <meta
+      name="description"
+      content="Aurora Films — A premium film production studio dedicated to cinematic storytelling that moves audiences."
+    />
+    <meta property="og:title" content="Film Studio Portfolio" />
+    <meta
+      property="og:description"
+      content="A cinematic portfolio showcasing our film productions, creative projects, and visual storytelling."
+    />
+    <meta
+      property="og:image"
+      content="https://aurora-films-portfolio.vercel.app/preview.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:url"
+      content="https://aurora-films-portfolio.vercel.app/"
+    />
+    <meta property="og:type" content="website" />
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
 
-  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-</head>
-<body>
-  <!-- Custom Cursor -->
-  <div id="cursor" class="cursor">
-    <div class="cursor-dot"></div>
-    <div class="cursor-circle"></div>
-  </div>
-
-  <!-- Page Transition Overlay -->
-  <div id="page-transition" class="page-transition">
-    <div class="transition-slide"></div>
-    <div class="transition-slide"></div>
-  </div>
-
-  <!-- Header -->
-  <header id="header" class="header">
-    <a href="/" class="logo" data-link>AURORA</a>
-    <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Menu">
-      <span class="menu-line"></span>
-      <span class="menu-line"></span>
-    </button>
-  </header>
-
-  <!-- Slide-out Navigation -->
-  <nav id="nav-overlay" class="nav-overlay">
-    <div class="nav-content">
-      <div class="nav-links">
-        <a href="/" class="nav-link" data-link><span class="nav-link-num">01</span><span class="nav-link-text">Home</span></a>
-        <a href="/work" class="nav-link" data-link><span class="nav-link-num">02</span><span class="nav-link-text">Work</span></a>
-        <a href="/about" class="nav-link" data-link><span class="nav-link-num">03</span><span class="nav-link-text">About</span></a>
-        <a href="/contact" class="nav-link" data-link><span class="nav-link-num">04</span><span class="nav-link-text">Contact</span></a>
-      </div>
-      <div class="nav-footer">
-        <div class="nav-socials">
-          <a href="#" class="social-link">Instagram</a>
-          <a href="#" class="social-link">Facebook</a>
-          <a href="#" class="social-link">LinkedIn</a>
-          <a href="#" class="social-link">Vimeo</a>
-        </div>
-        <p class="nav-copy">&copy; 2025 Aurora Films. All rights reserved.</p>
-      </div>
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  </head>
+  <body>
+    <!-- Custom Cursor -->
+    <div id="cursor" class="cursor">
+      <div class="cursor-dot"></div>
+      <div class="cursor-circle"></div>
     </div>
-  </nav>
 
-  <!-- Main Content -->
-  <main id="app"></main>
+    <!-- Page Transition Overlay -->
+    <div id="page-transition" class="page-transition">
+      <div class="transition-slide"></div>
+      <div class="transition-slide"></div>
+    </div>
 
-  <script type="module" src="/src/main.js"></script>
-</body>
+    <!-- Header -->
+    <header id="header" class="header">
+      <a href="/" class="logo" data-link>AURORA</a>
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Menu">
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+      </button>
+    </header>
+
+    <!-- Slide-out Navigation -->
+    <nav id="nav-overlay" class="nav-overlay">
+      <div class="nav-content">
+        <div class="nav-links">
+          <a href="/" class="nav-link" data-link
+            ><span class="nav-link-num">01</span
+            ><span class="nav-link-text">Home</span></a
+          >
+          <a href="/work" class="nav-link" data-link
+            ><span class="nav-link-num">02</span
+            ><span class="nav-link-text">Work</span></a
+          >
+          <a href="/about" class="nav-link" data-link
+            ><span class="nav-link-num">03</span
+            ><span class="nav-link-text">About</span></a
+          >
+          <a href="/contact" class="nav-link" data-link
+            ><span class="nav-link-num">04</span
+            ><span class="nav-link-text">Contact</span></a
+          >
+        </div>
+        <div class="nav-footer">
+          <div class="nav-socials">
+            <a href="#" class="social-link">Instagram</a>
+            <a href="#" class="social-link">Facebook</a>
+            <a href="#" class="social-link">LinkedIn</a>
+            <a href="#" class="social-link">Vimeo</a>
+          </div>
+          <p class="nav-copy">&copy; 2025 Aurora Films. All rights reserved.</p>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="app"></main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
 </html>
